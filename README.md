@@ -76,3 +76,12 @@ This project was completed as part of a competition using proprietary health dat
 - All findings presented here are aggregated and de-identified
 
 ---
+
+## Team
+
+- Manya Garg
+- Hao Lun Li
+- Anne Nguyen
+- John Liu
+
+*ASA DataFest 2026 | WiDS@UBC | March 2026*
